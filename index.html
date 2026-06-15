@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✅ TODO</title>
+    <link rel="stylesheet" href="./styles/main.css">
+    <script src="./scripts/main.js" defer></script>
+</head>
+
+<body>
+<!-- TODO_CONTAINER -->
+    <h1 class="todo_title">TODO list - Ajout de tâches</h1>
+    <div class="form_container">
+        <form action="" class="add_task">
+            <label for="task_title">Nom de la mission</label> <br>
+            <input type="text" name="task_title" id="task_title"> <br>
+            <br>
+<!-- ROW ELEMENTS -->
+            <div class="row">
+                <div class="column">
+                    <label for="dev_name">Developpeur·euse assigné·e</label>
+                    <div class="select_container">
+                        <select name="dev_name" id="dev_name">
+                            <option value="aude">Aude</option>
+                            <option value="thomas">Thomas</option>
+                            <option value="khun">Khun</option>
+                            <option value="bastien">Bastien</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="column date_div">
+                    <label for="dead_line">Date de fin</label> <br>
+                    <input type="date" name="dead_line" id="dead_line"> <br>
+                </div>
+            </div>
+            <br>
+<!-- CHECKBOX -->
+            <div class="important_row">
+                <label for="urgent" class="important_label">Importance</label>
+                <input type="checkbox" name="urgent" id="urgent" value="Cocher si urgente">
+                <span class="urgent_text">Cocher si urgente</span>
+            </div>
+            <br>
+            <br>
+<!-- ADD BUTTON -->
+            <button type="button" id="submit_btn">Ajouter la tâche</button>
+        </form>
+        
+    </div>
+    <br>
+<!-- SORT BUTTON -->
+    <div class="sort_btn">
+        <button id="recent">Trier par ordre chronologique</button>
+        <button id="old">Trier par ordre antichronologique</button>
+    </div>
+    <br>
+<!-- TABLE -->
+    <table class="tasks_table">
+        <thead>
+            <tr>
+                <th class="th1">Tâches</th>
+                <th class="th2">Développeurs·euses</th>
+                <th class="th3">Dates</th>
+                <th class="th4">Action</th>
+            </tr>
+        </thead>
+        <tbody  id="tasks_table">
+<!-- Lignes insérées depuis JS -->
+        </tbody>
+    </table>
+
+</body>
+</html>

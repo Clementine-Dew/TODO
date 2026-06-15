@@ -1,0 +1,197 @@
+/* FAIRE MES IMPORTS */
+@font-face {
+    font-family: MontserratAlternates-Light;
+    src: url(../assets/fonts/MontserratAlternates-Light.ttf) format('truetype')
+}
+
+/* LAYOUT GENERAL */
+body {
+    background-color: #2F1630;
+    font-family: MontserratAlternates-Light;
+}
+
+h1 {
+    color: #00ff66;
+    text-align: center;
+    border: 1px solid #00ff66;
+    border-radius: 8px;
+    width: 56%;
+    margin: auto;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: MontserratAlternates-Light;
+}
+
+/* FORMULAIRE */
+form {
+    width: 50%;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #00ff66;
+    border-radius: 8px;
+    line-height: 2;
+    margin-bottom: 20px;
+
+    label {
+        width: 100%;
+        color: #00ff66;
+        font-family: MontserratAlternates-Light;
+    }
+
+    input {
+        width: 45%;
+        height: 20px;
+        background-color: #2F1630;
+        color: #00ff66;
+        font-family: MontserratAlternates-Light;
+
+        &:focus {
+            border: 1px solid #00ff66;
+            outline: none;
+        }
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+}
+
+.select_container select,
+.select_container select option {
+    background-color: #2F1630;
+    color:#00ff66;
+    font-family: MontserratAlternates-Light !important; 
+    width: 92%;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+.row {
+    display: flex;
+    width: 100%;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+
+    input {
+        width: 95%;
+    }
+}
+
+.important_row {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+
+    .important_label {
+        margin: 0;
+}
+
+    .urgent_text {
+        color: #00ff66;
+        font-size: 10px;
+        width: 20%;
+    }
+}
+
+/* BOUTON AJOUT DE TACHE */
+#submit_btn {
+    background-color:#2F1630;
+    color: #00ff66;
+    font-family: MontserratAlternates-Light !important; 
+    padding: 8px;
+    border: 1px solid #00ff66;
+    border-radius: 6px;
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+/* BOUTONS POUR TRIER MON TABLEAU */
+.sort_btn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+
+    #recent {
+        background-color:#2F1630;
+        color: #00ff66;
+        font-family: MontserratAlternates-Light !important; 
+        padding: 8px;
+        border: 1px solid #00ff66;
+        border-radius: 6px;
+        width: 27.3%;
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    #old {
+        background-color:#2F1630;
+        color: #00ff66;
+        font-family: MontserratAlternates-Light !important; 
+        padding: 8px;
+        border: 1px solid #00ff66;
+        border-radius: 6px;
+        width: 27.3%;
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+}
+
+/* TABLEAU REGROUPANT MES DIFFERENTES TACHES */
+table {
+    border: 1px solid #00ff66;
+    border-radius: 8px;
+    border-collapse: separate;
+    margin: auto;
+    color:#00ff66;
+    width: 56.3%;
+    overflow: hidden;
+    margin-bottom: 20px;
+    
+}
+
+thead {
+    color: #00ff66;
+}
+
+td,
+th {
+    /* border: 1px solid #00ff66; */
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #00ff66;
+    border-right: 1px solid #00ff66;
+}
+
+tr td:last-child,
+tr th:last-child {
+    border-right: none;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* MODIFICATIONS A APPORTER SI CHECKBOX COCHEE */
+.red_style,
+tr.red_style,
+td.red_style {
+    color: red;
+    text-transform: uppercase;
+    border-color: red;
+}
