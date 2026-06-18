@@ -14,10 +14,11 @@
     <h1 class="todo_title">TODO list - Ajout de tâches</h1>
     <div class="form_container">
         <form action="" class="add_task">
-            <label for="task_title">Nom de la mission</label> <br>
-            <input type="text" name="task_title" id="task_title"> <br>
-            <br>
-<!-- ROW ELEMENTS -->
+            <div class="label_input_column">
+                <label for="task_title">Nom de la mission</label>
+                <input type="text" name="task_title" id="task_title">
+            </div>
+<!-- ROW_ELEMENTS -->
             <div class="row">
                 <div class="column">
                     <label for="dev_name">Developpeur·euse assigné·e</label>
@@ -31,11 +32,12 @@
                     </div>
                 </div>
                 <div class="column date_div">
-                    <label for="dead_line">Date de fin</label> <br>
-                    <input type="date" name="dead_line" id="dead_line"> <br>
+                    <label for="dead_line">Date de fin</label>
+                    <div>
+                        <input type="date" name="dead_line" id="dead_line">
+                    </div>
                 </div>
             </div>
-            <br>
 <!-- CHECKBOX -->
             <div class="important_row">
                 <label for="urgent" class="important_label">Importance</label>
@@ -43,14 +45,16 @@
                 <span class="urgent_text">Cocher si urgente</span>
             </div>
             <br>
-            <br>
-<!-- ADD BUTTON -->
-            <button type="button" id="submit_btn">Ajouter la tâche</button>
+<!-- ADD_BUTTON -->
+            <div class="btn_container">
+                <button type="button" id="submit_btn">Ajouter la tâche</button>
+            </div>
+            
         </form>
         
     </div>
     <br>
-<!-- SORT BUTTON -->
+<!-- SORT_BUTTON -->
     <div class="sort_btn">
         <button id="recent">Trier par ordre chronologique</button>
         <button id="old">Trier par ordre antichronologique</button>

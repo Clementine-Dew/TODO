@@ -28,12 +28,17 @@ SUBMIT_BTN.onclick = () => {
     add_line(OBJ);
 
     // REMETTRE MON INPUT VIDE A CHAQUE AJOUT
-    TASK_NAME.value = ``;
+    TASK_NAME.value = null;
 }
 
-// TRIER LES LIGNES > VOIR LES PLUS RECENTES
-RECENT_BTN.onclick = () => {
-    myArray.sort((t1, t2) => t1.dl > t2.dl);
+// TRIER LES LIGNES
+function sort_btn(tosort) {
+    if(tosort === `recent`) {
+        myArray.sort((t1, t2) => t1.dl > t2.dl);
+    } else {
+        myArray.sort((t1, t2) => t1.dl < t2.dl);
+    }
+
     TASKS_TABLE.innerHTML = '';
 
     for(let OBJ of myArray) {
@@ -41,15 +46,9 @@ RECENT_BTN.onclick = () => {
     };
 };
 
-// TRIER LES LIGNES > VOIR LES PLUS LOINTAINES
-OLD_BTN.onclick = () => {
-    myArray.sort((t1, t2) => t1.dl < t2.dl);
-    TASKS_TABLE.innerHTML = '';
+RECENT_BTN.onclick = () => sort_btn(`recent`);
+OLD_BTN.onclick = () => sort_btn(`old`);
 
-    for (let OBJ of myArray) {
-        add_line(OBJ);
-    };
-};
 
 // FONCTION QUI CREE LA LIGNE ET LES CELLULES DE MON TABLEAU ET LES AJOUTE A MA LIGNE
 function add_line(OBJ) {
@@ -70,6 +69,7 @@ function add_line(OBJ) {
     const TD4 = document.createElement(`td`);
     const BTN_DELETTE = document.createElement(`button`);
     BTN_DELETTE.innerText = `Supprimer`;
+    BTN_DELETTE.classList.add("btn_design");
     TD4.append(BTN_DELETTE);
 
     // SUPPRIMER L'ELEMENT DANS MON TABLEAU VISIBLE
